@@ -16,6 +16,10 @@ In the style of John Barleycorn (Must Die)
 
 ## what is fips 140?
 
+
+More resources to view: 
+
+https://crypto.stackexchange.com/questions/96235/why-is-fips-140-2-compliance-controversial
 a standard
 
 ## why
