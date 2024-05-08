@@ -17,6 +17,11 @@ In the style of John Barleycorn (Must Die)
 ## what is fips 140?
 
 
+
+## Random ideas
+
+USGov has chosen to "trust" certificate authorities, including the non-profit LetsEncrypt. Can we also chose to trust OpenCryptoAudit and the open source community, if they've demonstrated adherence to particular practices?
+
 More resources to view: 
 
 https://crypto.stackexchange.com/questions/96235/why-is-fips-140-2-compliance-controversial
