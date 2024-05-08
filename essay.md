@@ -27,6 +27,8 @@ a standard
 
 https://alsmola.medium.com/meeting-the-fedramp-fips-140-2-requirement-on-aws-e9886ba3f66b
 
+CSP-AB FIPS paper: https://www.csp-ab.com/_files/ugd/67ea70_96f8cb9502e84eaa953fd48af1b9631d.pdf
+
 
 
 ## why
