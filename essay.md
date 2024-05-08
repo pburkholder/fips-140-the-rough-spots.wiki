@@ -18,9 +18,7 @@ In the style of John Barleycorn (Must Die)
 
 
 
-## Random ideas
 
-USGov has chosen to "trust" certificate authorities, including the non-profit LetsEncrypt. Can we also chose to trust OpenCryptoAudit and the open source community, if they've demonstrated adherence to particular practices?
 
 More resources to view: 
 
@@ -31,4 +29,7 @@ a standard
 
 market forces in the 1990s had not produced cryptographic algorithms or implementations that we up to the task of protecting U.S. Government  computers (particularly when stolen)
 
+# Random ideas
+
+USGov has chosen to "trust" certificate authorities, including the non-profit LetsEncrypt. Can we also chose to trust OpenCryptoAudit and the open source community, if they've demonstrated adherence to particular practices?  They've also chose to trust CIS benchmarks (when STIGs aren't available).
 
