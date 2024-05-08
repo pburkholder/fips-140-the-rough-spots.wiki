@@ -25,6 +25,10 @@ More resources to view:
 https://crypto.stackexchange.com/questions/96235/why-is-fips-140-2-compliance-controversial
 a standard
 
+https://alsmola.medium.com/meeting-the-fedramp-fips-140-2-requirement-on-aws-e9886ba3f66b
+
+
+
 ## why
 
 market forces in the 1990s had not produced cryptographic algorithms or implementations that we up to the task of protecting U.S. Government  computers (particularly when stolen)
